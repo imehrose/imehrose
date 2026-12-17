@@ -1,6 +1,6 @@
 ## Mehrose Babar — Senior Full-Stack & AI Engineer
 
-I build multi-tenant SaaS platforms and AI-agent workflows for healthcare and operations teams. Founder, [CodeCrafters.ai](https://codecraftersai.com/).
+I build multi-tenant SaaS platforms and AI-agent workflows for healthcare and operations teams.
 
 ### Stack
 **Languages:** TypeScript, JavaScript, Python  
